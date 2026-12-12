@@ -56,7 +56,7 @@ you type to start the commotion is just `wag`.
   stripped, tabs are expanded to spaces, and invalid UTF-8 is replaced rather
   than breaking the display.
 
-## <img width="10%" height="10%" alt="HDAE logo" src="images/hdae.svg">
+## <img width="15%" height="15%" alt="HDAE logo" src="images/hdae.svg">
 
 This app was created through `Human-Designed Agentic Engineering` (HDAE).  If
 you're an AI purist, close the tab and move on.
